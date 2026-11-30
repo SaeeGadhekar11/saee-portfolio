@@ -198,13 +198,13 @@ function App() {
           <div className="container">
             <div className="section-heading"><span>04 / EDUCATION & CERTIFICATIONS</span><h2>Learning that shaped<br/><em>my foundation.</em></h2></div>
             <div className="education-summary">
-              <div><span>CDAC</span><strong>62%</strong><small>PGCP-AC</small></div>
+              <div><span>CDAC</span><strong>73%</strong><small>PGCP-AC</small></div>
               <div><span>ENGINEERING</span><strong>7.9</strong><small>CGPA</small></div>
               <div><span>HSC</span><strong>81.3%</strong><small>Higher Secondary</small></div>
               <div><span>SSC</span><strong>80.80%</strong><small>Secondary</small></div>
             </div>
             <div className="timeline">
-              <div className="timeline-item"><div className="timeline-dot"/><div className="timeline-year">Feb 2026 — Aug 2026</div><div><h3>PGCP-AC / CDAC</h3><p>MET Institute of Information Technology, Nashik — C-DAC</p><strong>Percentage: 62%</strong></div></div>
+              <div className="timeline-item"><div className="timeline-dot"/><div className="timeline-year">Feb 2026 — Aug 2026</div><div><h3>PGCP-AC / CDAC</h3><p>MET Institute of Information Technology, Nashik — C-DAC</p><strong>Percentage: 73%</strong></div></div>
               <div className="timeline-item"><div className="timeline-dot"/><div className="timeline-year">2021 — 2025</div><div><h3>B.E. — Electronics & Telecommunication Engineering</h3><p>Gokhale Education Society's R. H. Sapat College of Engineering, Nashik</p><strong>CGPA: 7.9</strong></div></div>
               <div className="timeline-item"><div className="timeline-dot"/><div className="timeline-year">2019 — 2021</div><div><h3>HSC</h3><p>Karmaveer Shantarambapu Kondaji Wavare Arts, Science & Commerce College, Nashik</p><strong>Percentage: 81.3%</strong></div></div>
               <div className="timeline-item"><div className="timeline-dot"/><div className="timeline-year">2019</div><div><h3>SSC</h3><p>Rachana Vidyalaya, Nashik</p><strong>Percentage: 80.80%</strong></div></div>

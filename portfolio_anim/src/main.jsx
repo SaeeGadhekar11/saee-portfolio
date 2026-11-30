@@ -153,7 +153,7 @@ function App() {
                 <p>I’m looking for an entry-level opportunity where I can contribute, learn from experienced teams and grow into a skilled software professional.</p>
               </div>
               <div className="fact-stack">
-                <div className="fact"><div className="fact-icon"><MapPin size={19}/></div><div><small>Based in</small><strong>Nashik, Maharashtra</strong></div><span className="fact-arrow">↗</span></div>
+                <div className="fact"><div className="fact-icon"><MapPin size={19}/></div><div><small>Based in</small><strong>Pune, Maharashtra</strong></div><span className="fact-arrow">↗</span></div>
                 <div className="fact"><div className="fact-icon"><GraduationCap size={19}/></div><div><small>Latest education</small><strong>PGCP-AC / CDAC Graduate</strong></div><span className="fact-arrow">↗</span></div>
                 <div className="fact"><div className="fact-icon"><Award size={19}/></div><div><small>Career interest</small><strong>Software & Full-Stack Development</strong></div><span className="fact-arrow">↗</span></div>
               </div>
